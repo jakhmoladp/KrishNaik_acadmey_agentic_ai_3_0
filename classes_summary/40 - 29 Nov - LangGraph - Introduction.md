@@ -6,6 +6,12 @@
 **🧩 Project:** First LangGraph session
 
 ---
+## Reference Material
+- Github Codebase: https://github.com/mayank953/Live-Class-2026/tree/main/modules/08-langgraph
+- Mayank's Summary Notes for LangGraph: 
+    - https://github.com/mayank953/Live-Class-2026/blob/main/classes/2026-11-29-closing-the-crossexam-project-starting-langgraph.md
+
+---
 
 ## 📌 Session Summary
 **These notes are the second part of the session covering the introduction of LangGraph.**
